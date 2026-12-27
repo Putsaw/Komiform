@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Komiform – Massage</title>
+    <meta
+      name="description"
+      content="Komiform erbjuder avslappnande och professionell massage. Se priser och kontakta oss för att boka tid."
+    />
+    <meta name="theme-color" content="#2f5d50" />
+    <meta property="og:title" content="Komiform – Massage" />
+    <meta
+      property="og:description"
+      content="Avslappnande och professionell massage. Se priser och kontakta oss för att boka tid."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="sv_SE" />
+    <link rel="icon" href="assets/Logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/Logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Hoppa till innehåll</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Komiform">
+          <img src="assets/Logo.svg" alt="Komiform" class="brand-logo" width="180" height="103" />
+        </a>
+
+        <div class="header-actions">
+          <nav class="main-nav" aria-label="Primary">
+            <a href="#tjanster" data-i18n="nav.services">Tjänster</a>
+            <a href="#priser" data-i18n="nav.prices">Priser</a>
+            <a href="#om" data-i18n="nav.about">Om mig</a>
+            <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+          </nav>
+
+          <div class="lang-switch" aria-label="Language">
+            <span class="lang-label" data-i18n="lang.label">Språk</span>
+            <div class="lang-buttons" role="group" aria-label="Select language">
+              <button type="button" class="lang-btn is-active" data-lang="sv" aria-pressed="true" lang="sv">SV</button>
+              <button type="button" class="lang-btn" data-lang="fi" aria-pressed="false" lang="fi">FI</button>
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" lang="en">EN</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Massage &amp; välmående</p>
+          <h1 class="hero-title">
+            <span data-i18n="hero.title">En paus för kroppen.</span>
+            <span class="hero-title-soft" data-i18n="hero.titleSoft">Tid för dig.</span>
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Komiform erbjuder professionell massage i en lugn och personlig miljö.
+            Vi hjälper dig att slappna av, återhämta dig och må bättre i vardagen.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#kontakt" data-i18n="hero.ctaPrimary">Boka tid</a>
+            <a class="btn btn-secondary" href="#priser" data-i18n="hero.ctaSecondary">Se priser</a>
+          </div>
+          <ul class="hero-points" aria-label="Highlights">
+            <li>
+              <span class="point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M12 21s-7-4.4-7-10.2a4.2 4.2 0 0 1 7-2.7 4.2 4.2 0 0 1 7 2.7C19 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span data-i18n="hero.point1">Personlig behandling</span>
+            </li>
+            <li>
+              <span class="point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M4 12.5 9 17l11-10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span data-i18n="hero.point2">Lugn &amp; trygg miljö</span>
+            </li>
+            <li>
+              <span class="point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <span data-i18n="hero.point3">Tider som passar dig</span>
+            </li>
+          </ul>
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="tjanster">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow" data-i18n="services.eyebrow">Tjänster</p>
+            <h2 data-i18n="services.title">Enkla tjänster för ditt välmående</h2>
+            <p class="section-lead" data-i18n="services.lead">
+              Hos Komiform får du personlig hjälp med fokus på återhämtning och välmående.
+              Behandlingen anpassas efter dina behov.
+            </p>
+          </div>
+
+          <div class="card-grid card-grid-two">
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M7 13c2-2 4-3 5-6 1 3 3 4 5 6 1.2 1.2 2 2.6 2 4.2A5 5 0 0 1 12 22a5 5 0 0 1-7-4.8c0-1.6.8-3 2-4.2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <p class="card-tag" data-i18n="services.card1.tag">60 minuter</p>
+              <h3 data-i18n="services.card1.title">Klassisk massage</h3>
+              <p data-i18n="services.card1.text">En avslappnande och återhämtande helkroppsmassage som lindrar spänningar, ökar cirkulationen och hjälper dig att må bättre.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2 2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 12h4M9 16h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="m15 13 2 2 4-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <p class="card-tag" data-i18n="services.card2.tag">Individuellt</p>
+              <h3 data-i18n="services.card2.title">Rådgivning för träningsprogram</h3>
+              <p data-i18n="services.card2.text">Personlig rådgivning och ett träningsprogram som anpassas efter dina mål, din vardag och dina förutsättningar.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="priser">
+        <div class="container">
+          <div class="section-header section-header-row">
+            <div>
+              <p class="eyebrow" data-i18n="prices.eyebrow">Priser</p>
+              <h2 data-i18n="prices.title">Tydliga &amp; enkla priser</h2>
+              <p class="section-lead" data-i18n="prices.lead">
+                Enkla och tydliga priser utan krångel.
+              </p>
+            </div>
+          </div>
+
+          <div class="price-list" role="list">
+            <div class="price-item" role="listitem">
+              <div class="price-item-main">
+                <h3 class="price-name" data-i18n="prices.item1.name">Klassisk massage</h3>
+                <p class="price-meta" data-i18n="prices.item1.meta">60 min</p>
+              </div>
+              <p class="price-amount" data-i18n="prices.item1.price">60 €</p>
+            </div>
+
+            <!-- <div class="price-item" role="listitem">
+              <div class="price-item-main">
+                <h3 class="price-name" data-i18n="prices.item2.name">Rådgivning för träningsprogram</h3>
+                <p class="price-meta" data-i18n="prices.item2.meta">Individuellt upplägg efter dina mål</p>
+              </div>
+              <p class="price-amount price-amount-muted" data-i18n="prices.item2.price">Enligt överenskommelse</p>
+            </div> -->
+          </div>
+
+          <!-- <p class="prices-note" data-i18n="prices.note">
+            Vill du veta mer om vilken tjänst som passar dig? Hör gärna av dig så hjälper vi dig.
+          </p> -->
+        </div>
+      </section>
+
+      <section class="section section-soft" id="om">
+        <div class="container about-layout">
+          <div class="about-media">
+            <div class="about-photo-frame">
+              <img
+                src="assets/owner.jpg"
+                alt="Platshållare för foto. Byt ut mot ett eget foto."
+                class="about-photo"
+                data-i18n-alt="about.photoAlt"
+                width="600"
+                height="750"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="eyebrow" data-i18n="about.eyebrow">Om mig</p>
+            <h2 data-i18n="about.title">Lokal, personlig och nära</h2>
+            <p class="section-lead about-lead" data-i18n="about.lead">
+              Komiform är ett litet, lokalt företag med fokus på personlig service och välmående.
+            </p>
+            <div class="about-text">
+              <p data-i18n="about.p1">
+                [Skriv en kort presentation här. Berätta vem du är, din bakgrund inom massage och vad du brinner för.]
+              </p>
+              <p data-i18n="about.p2">
+                [Du kan också berätta varför du startade Komiform och hur du vill hjälpa dina kunder att må bättre i vardagen.]
+              </p>
+            </div>
+            <div class="about-signature" aria-hidden="true">
+              <span class="about-signature-line"></span>
+              <span class="about-signature-name">Nina</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="kontakt">
+        <div class="container contact-layout">
+          <div class="contact-intro">
+            <p class="eyebrow" data-i18n="contact.eyebrow">Kontakt</p>
+            <h2 data-i18n="contact.title">Boka tid eller ställ en fråga</h2>
+            <p class="section-lead" data-i18n="contact.lead">
+              Kontakta oss för bokning eller mer information. Vi svarar så snart som möjligt.
+            </p>
+            <p class="contact-booking" data-i18n="contact.booking">
+              Bokning sker via telefon, SMS eller e-post.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <ul class="contact-list">
+              <li class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M7 4h3l2 5-2 1c.8 1.8 2.2 3.2 4 4l1-2 5 2v3c0 1.1-.9 2-2 2A13 13 0 0 1 5 6c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <p class="contact-label" data-i18n="contact.phoneLabel">Telefon</p>
+                  <p class="contact-value">
+                    <a id="contact-phone" href="tel:+358503615015" data-i18n="contact.phoneValue">+358 50 361 5015</a>
+                  </p>
+                </div>
+              </li>
+
+              <li class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+                </span>
+                <div>
+                  <p class="contact-label" data-i18n="contact.emailLabel">E-post</p>
+                  <p class="contact-value">
+                    <a id="contact-email" href="mailto:nina.back.kjallberg@gmail.com" data-i18n="contact.emailValue">nina.back.kjallberg@gmail.com</a>
+                  </p>
+                </div>
+              </li>
+
+              <li class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M12 21s-6-5.1-6-10a6 6 0 1 1 12 0c0 4.9-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                </span>
+                <div>
+                  <p class="contact-label" data-i18n="contact.areaLabel">Område</p>
+                  <p class="contact-value" data-i18n="contact.areaValue">Vaasantie 2000, Ylimarkku</p>
+                </div>
+              </li>
+            </ul>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">
+          <span class="footer-name">Komiform</span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <span data-i18n="footer.tagline">Massage &amp; välmående</span>
+        </p>
+        <p class="footer-copy">
+          <span>&copy; <span id="year"></span> Komiform.</span>
+          <span class="footer-rights" data-i18n="footer.rights">Alla rättigheter förbehållna.</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
